@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task 4 — Responsive Navigation Bar</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+
+      <!-- LOGO -->
+      <a href="#" class="logo" aria-label="Flowdesk home">
+        <span class="logo-icon">◆</span>
+        <span class="logo-text">Flowdesk</span>
+      </a>
+
+      <!-- DESKTOP MENU -->
+      <nav class="nav-menu" id="navMenu" role="navigation" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#" class="nav-link active">Home</a></li>
+          <li class="has-dropdown">
+            <a href="#" class="nav-link dropdown-trigger" aria-haspopup="true" aria-expanded="false">
+              Products <span class="chevron">▾</span>
+            </a>
+            <div class="dropdown" role="menu">
+              <a href="#" class="dropdown-item" role="menuitem">
+                <span class="dd-icon">⚡</span>
+                <div>
+                  <div class="dd-title">Task Boards</div>
+                  <div class="dd-desc">Visual project tracking</div>
+                </div>
+              </a>
+              <a href="#" class="dropdown-item" role="menuitem">
+                <span class="dd-icon">📊</span>
+                <div>
+                  <div class="dd-title">Analytics</div>
+                  <div class="dd-desc">Reports & insights</div>
+                </div>
+              </a>
+              <a href="#" class="dropdown-item" role="menuitem">
+                <span class="dd-icon">🔗</span>
+                <div>
+                  <div class="dd-title">Integrations</div>
+                  <div class="dd-desc">Connect your stack</div>
+                </div>
+              </a>
+            </div>
+          </li>
+          <li><a href="#" class="nav-link">Pricing</a></li>
+          <li><a href="#" class="nav-link">Blog</a></li>
+          <li><a href="#" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+
+      <!-- ACTIONS -->
+      <div class="nav-actions">
+        <a href="#" class="btn-ghost-sm">Log in</a>
+        <a href="#" class="btn-solid-sm">Start free →</a>
+      </div>
+
+      <!-- HAMBURGER -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+        <span class="ham-line"></span>
+        <span class="ham-line"></span>
+        <span class="ham-line"></span>
+      </button>
+
+    </div>
+
+    <!-- MOBILE DRAWER -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <ul class="mobile-list">
+        <li><a href="#" class="mobile-link active">Home</a></li>
+        <li>
+          <button class="mobile-link mobile-accordion" id="mobileProductsBtn">
+            Products <span class="chevron">▾</span>
+          </button>
+          <div class="mobile-sub" id="mobileProducts">
+            <a href="#" class="mobile-sub-link">⚡ Task Boards</a>
+            <a href="#" class="mobile-sub-link">📊 Analytics</a>
+            <a href="#" class="mobile-sub-link">🔗 Integrations</a>
+          </div>
+        </li>
+        <li><a href="#" class="mobile-link">Pricing</a></li>
+        <li><a href="#" class="mobile-link">Blog</a></li>
+        <li><a href="#" class="mobile-link">About</a></li>
+      </ul>
+      <div class="mobile-actions">
+        <a href="#" class="btn-ghost-full">Log in</a>
+        <a href="#" class="btn-solid-full">Start for free →</a>
+      </div>
+    </div>
+
+  </header>
+
+  <!-- DEMO PAGE CONTENT -->
+  <main class="demo-content">
+    <div class="demo-inner">
+      <div class="demo-badge">Task 4 — Responsive Navigation Bar</div>
+      <h1>Resize the window<br />to see it in action</h1>
+      <p>This navbar is fully responsive with a hamburger menu on mobile, a smooth dropdown for the Products item on desktop, and a scroll-triggered background effect.</p>
+      <div class="demo-features">
+        <div class="demo-feat"><span class="feat-icon">✓</span> Logo + nav links + action buttons</div>
+        <div class="demo-feat"><span class="feat-icon">✓</span> Hamburger menu with animated icon</div>
+        <div class="demo-feat"><span class="feat-icon">✓</span> Mobile drawer with sub-accordion</div>
+        <div class="demo-feat"><span class="feat-icon">✓</span> Dropdown mega-menu on desktop</div>
+        <div class="demo-feat"><span class="feat-icon">✓</span> Scroll-aware background with shadow</div>
+        <div class="demo-feat"><span class="feat-icon">✓</span> Active link indicator</div>
+        <div class="demo-feat"><span class="feat-icon">✓</span> Keyboard & accessibility ready</div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
